@@ -1,0 +1,372 @@
+:root {
+    --bg: #0b0e14;
+    --panel: #121722;
+    --panel2: #171e2b;
+    --line: #283244;
+    --text: #edf3fb;
+    --muted: #98a6ba;
+    --cyan: #22d3ee;
+    --blue: #438bff;
+    --purple: #a78bfa;
+    --pink: #f472b6
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    min-height: 100vh
+}
+
+a {
+    color: var(--cyan);
+    text-decoration: none
+}
+
+a:hover {
+    color: #8beafa
+}
+
+.topbar {
+    background: rgba(12, 16, 24, .94);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(16px)
+}
+
+.navbar-brand {
+    letter-spacing: .04em
+}
+
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    background: linear-gradient(135deg, var(--blue), var(--purple));
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    margin-right: 7px
+}
+
+.brand-accent {
+    color: var(--cyan);
+    font-size: .72em;
+    letter-spacing: .16em;
+    margin-left: 5px
+}
+
+.nav-link {
+    color: #b8c5d7 !important
+}
+
+.nav-link:hover {
+    color: var(--cyan) !important
+}
+
+main {
+    min-height: calc(100vh - 135px)
+}
+
+.hero {
+    padding: 76px 0 55px;
+    background: radial-gradient(ellipse at 80% 10%, rgba(67, 139, 255, .20), transparent 36%), radial-gradient(ellipse at 65% 60%, rgba(167, 139, 250, .12), transparent 38%), linear-gradient(180deg, #101725, #0b0e14)
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .18em;
+    text-transform: uppercase
+}
+
+.hero h1 {
+    font-weight: 850;
+    letter-spacing: -.045em;
+    font-size: clamp(2.4rem, 6vw, 4.8rem);
+    line-height: 1.03
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, var(--cyan), #8aabff, var(--pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent
+}
+
+.lead {
+    color: #aab7ca;
+    max-width: 680px
+}
+
+.btn-cyan {
+    background: var(--cyan);
+    color: #06131a;
+    font-weight: 750;
+    border: 0
+}
+
+.btn-cyan:hover {
+    background: #8beafa;
+    color: #06131a
+}
+
+.btn-outline-light {
+    border-color: #45536a
+}
+
+.section {
+    padding: 46px 0
+}
+
+.section-title {
+    font-weight: 800;
+    letter-spacing: -.025em
+}
+
+.muted {
+    color: var(--muted)
+}
+
+.surface,
+.announcement-card,
+.stat-card,
+.form-panel {
+    background: linear-gradient(145deg, rgba(24, 32, 46, .98), rgba(16, 22, 32, .98));
+    border: 1px solid var(--line);
+    border-radius: 18px
+}
+
+.announcement-card {
+    height: 100%;
+    overflow: hidden;
+    transition: .2s
+}
+
+.announcement-card:hover {
+    transform: translateY(-3px);
+    border-color: #426b91
+}
+
+.announcement-card .card-body {
+    padding: 22px
+}
+
+.media-thumb {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    background: #090c12
+}
+
+.priority {
+    font-size: .68rem;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    font-weight: 800
+}
+
+.priority-urgent {
+    color: var(--pink)
+}
+
+.priority-important {
+    color: #fbbf24
+}
+
+.priority-normal {
+    color: var(--cyan)
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 30px;
+    font-size: .72rem;
+    background: #263245;
+    color: #cbd5e1
+}
+
+.status-published,
+.status-approved {
+    background: #123b38;
+    color: #6ee7b7
+}
+
+.status-pending,
+.status-scheduled {
+    background: #3b2e16;
+    color: #fcd34d
+}
+
+.status-returned {
+    background: #40243b;
+    color: #f9a8d4
+}
+
+.status-rejected {
+    background: #452126;
+    color: #fca5a5
+}
+
+.status-draft,
+.status-archived {
+    background: #29313e;
+    color: #cbd5e1
+}
+
+.stat-card {
+    padding: 22px
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 850
+}
+
+.stat-label {
+    font-size: .8rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: .1em
+}
+
+.form-control,
+.form-select {
+    background: #0c121c;
+    border: 1px solid #344258;
+    color: var(--text);
+    border-radius: 10px
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #0c121c;
+    color: var(--text);
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 .2rem rgba(34, 211, 238, .12)
+}
+
+.form-control::placeholder {
+    color: #65748a
+}
+
+.form-label {
+    color: #c7d2e2;
+    font-size: .88rem;
+    font-weight: 650
+}
+
+.form-panel {
+    padding: 26px
+}
+
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--text);
+    --bs-table-border-color: var(--line)
+}
+
+.table thead th {
+    color: #91a1b8;
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .1em
+}
+
+.footer {
+    border-top: 1px solid var(--line);
+    padding: 22px 0;
+    color: #78869a;
+    font-size: .8rem
+}
+
+.unit-pill {
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    padding: 15px;
+    background: #111824;
+    color: var(--text);
+    display: block;
+    height: 100%
+}
+
+.unit-pill:hover {
+    border-color: var(--cyan);
+    background: #14202e
+}
+
+.empty {
+    border: 1px dashed #3b4658;
+    border-radius: 16px;
+    padding: 40px;
+    text-align: center;
+    color: var(--muted)
+}
+
+.composer-tools {
+    border: 1px dashed #43516a;
+    border-radius: 12px;
+    padding: 16px
+}
+
+.media-frame {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #05080d
+}
+
+.media-frame img,
+.media-frame video {
+    max-width: 100%;
+    display: block
+}
+
+.media-frame audio {
+    width: 100%
+}
+
+.login-wrap {
+    max-width: 480px;
+    margin: 70px auto
+}
+
+.sidebar-link {
+    display: block;
+    padding: 10px 13px;
+    border-radius: 9px;
+    color: #b9c5d6
+}
+
+.sidebar-link:hover {
+    background: #1b2637;
+    color: var(--cyan)
+}
+
+.content-copy {
+    white-space: normal;
+    line-height: 1.8;
+    color: #d5deeb
+}
+
+.content-copy p {
+    margin-bottom: 1rem
+}
+
+@media(max-width:767px) {
+    .hero {
+        padding: 52px 0 38px
+    }
+
+    .form-panel {
+        padding: 18px
+    }
+
+    .stat-card {
+        padding: 16px
+    }
+}
